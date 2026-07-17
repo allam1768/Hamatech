@@ -1,10 +1,11 @@
 [submodule "folder-admin"]
 	path = Hamatech-admin
-	url = https://github.com/allam1768/Admin.git
+	url = git@github.com:allam1768/Admin.git
 [submodule "folder-worker"]
 	path = Hamatech-worker
-	url = https://github.com/allam1768/Worker.git
+	url = git@github.com:allam1768/Worker.git
 [submodule "folder-client"]
 	path = Hamatech-client
 	url = https://github.com/Ayambakar57/Client.git
+
 
