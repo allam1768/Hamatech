@@ -1,0 +1,9 @@
+[submodule "folder-admin"]
+	path = folder-admin
+	url = https://github.com/allam1768/Admin.git
+[submodule "folder-worker"]
+	path = folder-worker
+	url = https://github.com/allam1768/Worker.git
+[submodule "folder-client"]
+	path = folder-client
+	url = https://github.com/Ayambakar57/Client.git
